@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T10:45:05+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 9,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "芯片与算力：1 条，最值得看的是《Recent News | NVIDIA Blog》。",
+    "具身智能与机器人：1 条，最值得看的是《Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation》。",
+    "AI for Science：7 条，最值得看的是《System of agentic AI for the discovery of metal–organic frameworks - Nature》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 0 条。",
+      "items": []
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "Recent News | NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/recent-news",
+          "domain": "blogs.nvidia.com",
+          "published": "2026-11-23",
+          "point": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future Deb Shoquist leads operations at NVIDIA,…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
+          "url": "https://arxiv.org/html/2611.27689v2",
+          "domain": "arxiv.org",
+          "published": "2026-11-24",
+          "point": "Agentic frameworks connect foundation models to robots through perception, planning, and control interfaces. Language mo…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "System of agentic AI for the discovery of metal–organic frameworks - Nature",
+          "url": "https://www.nature.com/articles/s43588-026-01058-x",
+          "domain": "nature.com",
+          "published": "2026-11-20",
+          "point": "Recent breakthroughs in generative models, exemplified by AlphaFold in protein structure prediction28.\") and diffusion-b…",
+          "why": ""
+        },
+        {
+          "title": "Watch out, AlphaFold: Claude and ChatGPT’s new biology skills wow scientists - Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03836-z",
+          "domain": "nature.com",
+          "published": "2026-11-24",
+          "point": "## Generalists versus specialists The release of AlphaFold2, Google DeepMind’s blockbuster protein-structure-prediction…",
+          "why": ""
+        },
+        {
+          "title": "A defence-in-depth strategy for securing AI-driven biological sequence design - Nature",
+          "url": "https://www.nature.com/articles/s41467-026-78758-5",
+          "domain": "nature.com",
+          "published": "2026-11-19",
+          "point": "### Reporting summary Further information on research design is available in theNature Portfolio Reporting Summary linke…",
+          "why": ""
+        },
+        {
+          "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning - Nature",
+          "url": "https://www.nature.com/articles/s42256-026-01334-5",
+          "domain": "nature.com",
+          "published": "2026-11-26",
+          "point": "Reinforcement learning (RL) provides a framework for optimizing generative models by iterative exploration of complex pr…",
+          "why": ""
+        },
+        {
+          "title": "Bayesian optimisation and graph-based rheology enable sequence-dependent modelling of DNA materials - Nature",
+          "url": "https://www.nature.com/articles/s41524-026-02378-2",
+          "domain": "nature.com",
+          "published": "2026-11-20",
+          "point": "of a more coarse-grained bead-spring model. The bead-spring model allows efficient simulation of network formation betwe…",
+          "why": ""
+        },
+        {
+          "title": "Comparing acquisition function optimization methods in combinatorial Bayesian optimization for chemical materials discovery - Nature",
+          "url": "https://www.nature.com/articles/s41598-026-77520-7",
+          "domain": "nature.com",
+          "published": "2026-11-24",
+          "point": "Finally, the optimized excited state geometry is subjected to excited-state calculations using TDDFT to obtain property…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
