@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:09:38+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 15,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：1 条，最值得看的是《Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic》。",
+    "具身智能与机器人：7 条，最值得看的是《[2611.37854] ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision》。",
+    "AI for Science：7 条，最值得看的是《[2612.01844] A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic",
+          "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+          "domain": "anthropic.com",
+          "published": "2026-11-30",
+          "point": "Another reason may be that previous detection tools work in a fundamentally different way from AI models. Traditional fu…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 0 条。",
+      "items": []
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "[2611.37854] ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+          "url": "https://arxiv.org/abs/2611.37854",
+          "domain": "arxiv.org",
+          "published": "2026-11-28",
+          "point": "> Abstract:Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scal…",
+          "why": ""
+        },
+        {
+          "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
+          "url": "https://arxiv.org/abs/2611.37799",
+          "domain": "arxiv.org",
+          "published": "2026-11-30",
+          "point": "We establish a training and evaluation ecosystem spanning heterogeneous datasets and physics-based simulation with paire…",
+          "why": ""
+        },
+        {
+          "title": "[2611.37025] Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+          "url": "https://arxiv.org/abs/2611.37025",
+          "domain": "arxiv.org",
+          "published": "2026-11-27",
+          "point": "> Abstract:Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throu…",
+          "why": ""
+        },
+        {
+          "title": "[2611.36564] LEAP: Lean as Policy for Verifiable Robot Control",
+          "url": "https://arxiv.org/abs/2611.36564",
+          "domain": "arxiv.org",
+          "published": "2026-11-27",
+          "point": "> Abstract:A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle…",
+          "why": ""
+        },
+        {
+          "title": "[2612.01678] LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+          "url": "https://arxiv.org/abs/2612.01678",
+          "domain": "arxiv.org",
+          "published": "2026-12-01",
+          "point": "archive Press Enter to search · Advanced search # Computer Science > Robotics # Title:LocoMan: A Large-Scale Dataset and…",
+          "why": ""
+        },
+        {
+          "title": "[2611.37053] EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
+          "url": "https://arxiv.org/abs/2611.37053",
+          "domain": "arxiv.org",
+          "published": "2026-11-27",
+          "point": "> Abstract:Appropriate trust in human-robot collaboration depends on embodied agents' ability to assess their own perfor…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "[2612.01844] A Hybrid Equivariant-Scalar Message Passing Framework for Geometric Molecular Graphs",
+          "url": "https://arxiv.org/abs/2612.01844",
+          "domain": "arxiv.org",
+          "published": "2026-12-01",
+          "point": "archive Press Enter to search · Advanced search # Computer Science > Machine Learning # Title:A Hybrid Equivariant-Scala…",
+          "why": ""
+        },
+        {
+          "title": "Zero-shot de novo design of a metalloenzyme | Science",
+          "url": "https://www.science.org/doi/10.1126/science.aej3009",
+          "domain": "science.org",
+          "published": "2026-11-19",
+          "point": "# Zero-shot de novo design of a metalloenzyme ## Abstract cat/K M)/k w) of up to 3 x 10 13relative to the uncatalyzed re…",
+          "why": ""
+        },
+        {
+          "title": "[2611.22098] Every Measurement, Every Direction, All at Once: Multimodal Flow Matching for Molecules and Spectra",
+          "url": "https://arxiv.org/abs/2611.22098",
+          "domain": "arxiv.org",
+          "published": "2026-11-17",
+          "point": "archive Press Enter to search · Advanced search # Computer Science > Machine Learning # Title:Every Measurement, Every D…",
+          "why": ""
+        },
+        {
+          "title": "AI company’s research deepens mystery of vaults ... - Science",
+          "url": "https://www.science.org/content/article/ai-company-s-research-deepens-mystery-vaults-cells-strangest-particles",
+          "domain": "science.org",
+          "published": "2026-11-04",
+          "point": "Exclusive: AI company’s research deepens mystery of vaults, cells’ strangest particles Anthropic used its Claude AI to s…",
+          "why": ""
+        },
+        {
+          "title": "[2611.37044] Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+          "url": "https://arxiv.org/abs/2611.37044",
+          "domain": "arxiv.org",
+          "published": "2026-11-27",
+          "point": "> Abstract:Tissue function emerges from the spatial organization of cells across multiple scales. Local interactions sha…",
+          "why": ""
+        },
+        {
+          "title": "Research | SPJ",
+          "url": "https://spj.science.org/journal/research",
+          "domain": "spj.science.org",
+          "published": "2026-11-19",
+          "point": "The Open Access journal Research, published in association with CAST, publishes innovative, wide-ranging research in lif…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
