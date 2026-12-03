@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:17:16+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 23,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：6 条，最值得看的是《Beyond Reweighting: Architectural Post-Training for Reasoning LLMs》。",
+    "芯片与算力：8 条，最值得看的是《[2611.40808] Cost-Aware cHBM-Array Accelerator for LLM Decoding》。",
+    "具身智能与机器人：6 条，最值得看的是《WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception》。",
+    "AI for Science：3 条，最值得看的是《System of agentic AI for the discovery of metal–organic frameworks | Nature Computational Science》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 6 条。",
+      "items": [
+        {
+          "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs",
+          "url": "https://arxiv.org/html/2612.02014v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-01",
+          "point": "#### Inference. At deployment the head requires one backbone forward pass and one head evaluation, with no autoregressiv…",
+          "why": ""
+        },
+        {
+          "title": "Large Language Models Show Signs of Alignment with Human Neurocognition During Abstract Reasoning",
+          "url": "https://arxiv.org/html/2508.10057v2",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "Recent advances in LLMs have substantially improved performance on reasoning tasks, supported by reinforcement-learning…",
+          "why": ""
+        },
+        {
+          "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
+          "url": "https://arxiv.org/html/2612.00480v1",
+          "domain": "arxiv.org",
+          "published": "2026-11-29",
+          "point": "Training-Based Efficient Reasoning. A growing body of work improves reasoning efficiency through post-training, primaril…",
+          "why": ""
+        },
+        {
+          "title": "Physical Reasoning in Large Language Models is Shaped by Human Language",
+          "url": "https://arxiv.org/html/2609.20666v3",
+          "domain": "arxiv.org",
+          "published": "2026-11-27",
+          "point": "The cluster includes sparse 35B A3B models, with approximately 3B active parameters per token, and dense 27.8B models. L…",
+          "why": ""
+        },
+        {
+          "title": "Intern-Med: Step-Level Credit Assignment for Medical Reasoning",
+          "url": "https://arxiv.org/html/2611.37274v1",
+          "domain": "arxiv.org",
+          "published": "2026-11-27",
+          "point": "### 5.4 Reasoning-Length-Conditioned Analysis To examine how reasoning behavior changes after training, we condition acc…",
+          "why": ""
+        },
+        {
+          "title": "Large Language and Vision-Language Models as World Models: A Survey",
+          "url": "https://arxiv.org/html/2612.00190v1",
+          "domain": "arxiv.org",
+          "published": "2026-11-30",
+          "point": "■\\blacksquare Multimodal and Language Integration. JEPA has been extended to multimodal settings where vision and langua…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "[2611.40808] Cost-Aware cHBM-Array Accelerator for LLM Decoding",
+          "url": "https://arxiv.org/abs/2611.40808",
+          "domain": "arxiv.org",
+          "published": "2026-11-30",
+          "point": "> Abstract:Autoregressive decoding of mixture-of-experts (MoE) large language models is predominantly memory-bound due t…",
+          "why": ""
+        },
+        {
+          "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+          "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix",
+          "domain": "semiengineering.com",
+          "published": "2026-11-30",
+          "point": "2D Tunnel FET; in-memory photonic computing; India's $13.4B Semicon 2.0; SEMICON Taiwan; PCIe 6/7 test; MediaTek deal; 3…",
+          "why": ""
+        },
+        {
+          "title": "[2612.04175] SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline",
+          "url": "https://arxiv.org/abs/2612.04175",
+          "domain": "arxiv.org",
+          "published": "2026-12-02",
+          "point": "> Abstract:LLM inference is dominated by GeMV and softmax computations during attention. These computations impose subst…",
+          "why": ""
+        },
+        {
+          "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+          "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1",
+          "domain": "semiengineering.com",
+          "published": "2026-12-01",
+          "point": "2D Tunnel FET; in-memory photonic computing; India's $13.4B Semicon 2.0; SEMICON Taiwan; PCIe 6/7 test; MediaTek deal; 3…",
+          "why": ""
+        },
+        {
+          "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture | NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture",
+          "domain": "developer.nvidia.com",
+          "published": "2026-12-01",
+          "point": "### Where traditional deployments fall short Accelerated infrastructure helps with these challenges, but traditional dep…",
+          "why": ""
+        },
+        {
+          "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "domain": "nvidianews.nvidia.com",
+          "published": "2026-11-30",
+          "point": "DSX combines accelerated computing, networking, storage, software, power and cooling through extreme codesign for effici…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 6 条。",
+      "items": [
+        {
+          "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+          "url": "https://arxiv.org/html/2611.41697v1",
+          "domain": "arxiv.org",
+          "published": "2026-11-29",
+          "point": "Foundation-model agents connect language reasoning to robot actions by selecting skills \\, incorporating execution feedb…",
+          "why": ""
+        },
+        {
+          "title": "IIntroduction",
+          "url": "https://arxiv.org/html/2611.41507",
+          "domain": "arxiv.org",
+          "published": "2026-12-01",
+          "point": "Refer to caption ### II-B Initial end-to-end realization Being-0 (Yuan et al., 2025) is an initial realization of the ap…",
+          "why": ""
+        },
+        {
+          "title": "RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation",
+          "url": "https://arxiv.org/html/2611.41658",
+          "domain": "arxiv.org",
+          "published": "2026-12-01",
+          "point": "Extending foundation policies to humanoids requires learning coordinated behavior across the body, arms, and hands from…",
+          "why": ""
+        },
+        {
+          "title": "Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation",
+          "url": "https://arxiv.org/html/2612.00636v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-02",
+          "point": "Humanoid manipulation and mobile manipulation often exploit more than fingertips. Forearm and palm contact can stabilize…",
+          "why": ""
+        },
+        {
+          "title": "How Much Has Embodied AI Progressed? A Meta-Analysis onRobot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents",
+          "url": "https://arxiv.org/html/2611.37509",
+          "domain": "arxiv.org",
+          "published": "2026-11-27",
+          "point": "- Nguyen et al. (2026) Nguyen, T. S., Wang, Y. R., Shailesh, S., Yang, G., Hu, J., Jiang, J., Fang, H., Ren, Z., Luo, Z.…",
+          "why": ""
+        },
+        {
+          "title": "Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence",
+          "url": "https://arxiv.org/html/2612.00432v1",
+          "domain": "arxiv.org",
+          "published": "2026-11-30",
+          "point": "###### Index Terms: Tactile robotics, robotic manipulation, physical AI, embodied intelligence, dexterous manipulation,…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 3 条。",
+      "items": [
+        {
+          "title": "System of agentic AI for the discovery of metal–organic frameworks | Nature Computational Science",
+          "url": "https://www.nature.com/articles/s43588-026-01058-x",
+          "domain": "nature.com",
+          "published": "2026-11-20",
+          "point": "Recent breakthroughs in generative models, exemplified by AlphaFold in protein structure prediction28 and diffusion-base…",
+          "why": ""
+        },
+        {
+          "title": "Artificial intelligence in DNA repair: from mechanism to medicine | Experimental & Molecular Medicine",
+          "url": "https://www.nature.com/articles/s12276-026-01896-9",
+          "domain": "nature.com",
+          "published": "2026-11-26",
+          "point": "A fundamental challenge in DNA repair biology is understanding how dynamic protein assemblies coordinate repair pathway…",
+          "why": ""
+        },
+        {
+          "title": "An open agentic AI co-scientist for clinical and biomedical ...",
+          "url": "https://www.nature.com/articles/s41591-026-04808-6_reference.pdf",
+          "domain": "nature.com",
+          "published": "",
+          "point": "by KF Roberts · 2026 — An open agentic AI co-scientist for clinical and biomedical discovery. Highly accurate protein st…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
