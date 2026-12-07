@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T10:57:14+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 14,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：1 条，最值得看的是《Daily Papers - Hugging Face》。",
+    "芯片与算力：5 条，最值得看的是《NVIDIA and Partners Power Israel’s AI Infrastructure Buildout | NVIDIA Newsroom》。",
+    "具身智能与机器人：3 条，最值得看的是《Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence》。",
+    "AI for Science：5 条，最值得看的是《Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "Daily Papers - Hugging Face",
+          "url": "https://huggingface.co/papers",
+          "domain": "huggingface.co",
+          "published": "2026-12-04",
+          "point": "Submitted by vixj Submitted by yeyingjin Submitted by ghost233lism Submitted by taesiri Submitted by maxpzzhang Submitte…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 5 条。",
+      "items": [
+        {
+          "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+          "domain": "nvidianews.nvidia.com",
+          "published": "2026-12-01",
+          "point": "DSX combines accelerated computing, networking, storage, software, power and cooling through extreme codesign for effici…",
+          "why": ""
+        },
+        {
+          "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ | NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer",
+          "domain": "blogs.nvidia.com",
+          "published": "2026-12-03",
+          "point": "- Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, wit…",
+          "why": ""
+        },
+        {
+          "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery | NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+          "domain": "developer.nvidia.com",
+          "published": "2026-12-03",
+          "point": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI fa…",
+          "why": ""
+        },
+        {
+          "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models | NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models",
+          "domain": "developer.nvidia.com",
+          "published": "2026-12-04",
+          "point": "- Hardware and model architecture shape the bottleneck: B200’s higher memory bandwidth and capacity may give dense model…",
+          "why": ""
+        },
+        {
+          "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory DC61318 | GTC DC 2026 | NVIDIA On-Demand",
+          "url": "https://www.nvidia.com/en-us/on-demand/session/gtcdc26-dc61318",
+          "domain": "nvidia.com",
+          "published": "2026-12-03",
+          "point": "Visit your regional NVIDIA website for local content, pricing, and where to buy partners specific to your country.",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 3 条。",
+      "items": [
+        {
+          "title": "Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence",
+          "url": "https://arxiv.org/html/2612.00432v1",
+          "domain": "arxiv.org",
+          "published": "2026-11-30",
+          "point": "###### Index Terms: Tactile robotics, robotic manipulation, physical AI, embodied intelligence, dexterous manipulation,…",
+          "why": ""
+        },
+        {
+          "title": "WAX: Grounding World-Action Representation for Cross-EmbodimentRobot Learning",
+          "url": "https://arxiv.org/html/2612.06185",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "Cross-Embodiment Learning. Training shared policies on diverse robot data expands the manipulation experience available…",
+          "why": ""
+        },
+        {
+          "title": "ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use",
+          "url": "https://arxiv.org/html/2612.04995",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "Visuomotor imitation from demonstrations. Modern imitation learning has made rapid progress by training expressive visuo…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 5 条。",
+      "items": [
+        {
+          "title": "Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction",
+          "url": "https://arxiv.org/html/2611.22140v2",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "Predicting material properties is a central challenge in computational materials science, underpinning the discovery and…",
+          "why": ""
+        },
+        {
+          "title": "An open agentic AI co-scientist for clinical and biomedical ...",
+          "url": "https://www.nature.com/articles/s41591-026-04808-6_reference.pdf",
+          "domain": "nature.com",
+          "published": "",
+          "point": "by KF Roberts · 2026 · Cited by 1 — Highly accurate protein structure prediction with AlphaFold. ... From AI for Science…",
+          "why": ""
+        },
+        {
+          "title": "What 580,000 ChatGPT messages reveal about how scientists use AI | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03898-z",
+          "domain": "nature.com",
+          "published": "2026-12-02",
+          "point": "“To what extent are these ideas making their way into the \\[final] paper, and what is the broader impact of \\[those] ide…",
+          "why": ""
+        },
+        {
+          "title": "Who signs science?",
+          "url": "https://arxiv.org/html/2611.39869v1",
+          "domain": "arxiv.org",
+          "published": "2026-11-29",
+          "point": "Artificial intelligence (AI) offers important opportunities to explore observations, analyse unprecedented amounts of da…",
+          "why": ""
+        },
+        {
+          "title": "AI beats scientists at finding errors in clinical research papers | Science | AAAS",
+          "url": "https://www.science.org/content/article/ai-beats-scientists-finding-errors-clinical-research-papers",
+          "domain": "science.org",
+          "published": "2026-11-09",
+          "point": "The new work builds on a study published in 2008 in which 607 human reviewers evaluated three clinical trial papers. Tho…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
