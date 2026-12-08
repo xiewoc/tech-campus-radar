@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T15:22:12+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 22,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：3 条，最值得看的是《Evolutionary In-Context Learning for Classification with Large Language Models》。",
+    "芯片与算力：3 条，最值得看的是《NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers | NVIDIA Newsroom》。",
+    "具身智能与机器人：8 条，最值得看的是《IIntroduction》。",
+    "AI for Science：8 条，最值得看的是《Watch out, AlphaFold: Claude’s and ChatGPT’s new biology skills wow scientists | Nature》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 3 条。",
+      "items": [
+        {
+          "title": "Evolutionary In-Context Learning for Classification with Large Language Models",
+          "url": "https://arxiv.org/html/2612.07400v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "- • Overcoming the limitations of compact local language models. Future work will investigate cross-model knowledge tran…",
+          "why": ""
+        },
+        {
+          "title": "Paper page - PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+          "url": "https://huggingface.co/papers/2612.00725",
+          "domain": "huggingface.co",
+          "published": "2026-12-04",
+          "point": "Papers # PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act ## Abstract PuzzleMixEscape is an…",
+          "why": ""
+        },
+        {
+          "title": "CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models",
+          "url": "https://arxiv.org/html/2612.01116v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-02",
+          "point": "Large language models (LLMs) are aligned through instruction tuning, preference optimization, and other post-training te…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 3 条。",
+      "items": [
+        {
+          "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
+          "domain": "nvidianews.nvidia.com",
+          "published": "2026-12-01",
+          "point": "In Houston, Texas, Foxconn will be the first to manufacture containers using the NVIDIA DSX™ POD reference design for mo…",
+          "why": ""
+        },
+        {
+          "title": "Industrial Sector AI Solutions | NVIDIA",
+          "url": "https://www.nvidia.com/en-us/industries/industrial-sector",
+          "domain": "nvidia.com",
+          "published": "2026-12-02",
+          "point": "Designers, engineers, and analysts need to process massive models so they can innovate, iterate, and solve problems—all…",
+          "why": ""
+        },
+        {
+          "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers | NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers",
+          "domain": "blogs.nvidia.com",
+          "published": "2026-12-01",
+          "point": "## Expanding American Manufacturing Jobs Projected U.S. data-center investment in 2026 could support more than 300,000 A…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "IIntroduction",
+          "url": "https://arxiv.org/html/2611.41507",
+          "domain": "arxiv.org",
+          "published": "2026-12-01",
+          "point": "Refer to caption ### II-B Initial end-to-end realization Being-0 (Yuan et al., 2025) is an initial realization of the ap…",
+          "why": ""
+        },
+        {
+          "title": "RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation",
+          "url": "https://arxiv.org/html/2611.41658",
+          "domain": "arxiv.org",
+          "published": "2026-12-01",
+          "point": "Extending foundation policies to humanoids requires learning coordinated behavior across the body, arms, and hands from…",
+          "why": ""
+        },
+        {
+          "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+          "url": "https://arxiv.org/html/2612.07456",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "## 3 Methods Current robot foundation models can transfer task understanding across scenes and instructions, but their a…",
+          "why": ""
+        },
+        {
+          "title": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation",
+          "url": "https://arxiv.org/html/2612.00389v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-02",
+          "point": "We propose iCub-LeRobot, a framework that integrates the iCub humanoid robot \\ into the modern ecosystem of foundational…",
+          "why": ""
+        },
+        {
+          "title": "Recursive Self-Improvement in Embodied Agents:What the Robot Experiments Show",
+          "url": "https://arxiv.org/html/2612.06775v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "Foundation models widen the design space. OMNI-EPIC generates executable environments and rewards, conditioning proposed…",
+          "why": ""
+        },
+        {
+          "title": "WAX: Grounding World-Action Representation for Cross-EmbodimentRobot Learning",
+          "url": "https://arxiv.org/html/2612.06185",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "Cross-Embodiment Learning. Training shared policies on diverse robot data expands the manipulation experience available…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Watch out, AlphaFold: Claude’s and ChatGPT’s new biology skills wow scientists | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03836-z",
+          "domain": "nature.com",
+          "published": "2026-11-24",
+          "point": "## Generalists versus specialists The unveiling in 2020 of AlphaFold2, Google DeepMind’s blockbuster AI tool for protein…",
+          "why": ""
+        },
+        {
+          "title": "AI-designed molecules look impressive. How often do they work? | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03887-2",
+          "domain": "nature.com",
+          "published": "2026-12-01",
+          "point": "Generative artificial intelligence has begun to fundamentally transform the designing of synthetic proteins and chemical…",
+          "why": ""
+        },
+        {
+          "title": "Deep learning–assisted electron microscopy for apparent Z-height mapping of atomically dispersed catalysts | Science Advances",
+          "url": "https://www.science.org/doi/10.1126/sciadv.aef7673",
+          "domain": "science.org",
+          "published": "2026-11-13",
+          "point": "31 Fig. 1A). A) Schematic of the CycleGAN-UNet–based framework for single atom detection in ADF-STEM images. ADF-STEM im…",
+          "why": ""
+        },
+        {
+          "title": "Research articles | npj Computational Materials",
+          "url": "https://preview-www.nature.com/npjcompumats/research-articles",
+          "domain": "preview-nature.com",
+          "published": "2026-12-05",
+          "point": "A differentiable machine learning small-angle X-ray scattering analysis framework for structure elucidation of lipid nan…",
+          "why": ""
+        },
+        {
+          "title": "Zero-shot de novo design of a metalloenzyme | Science",
+          "url": "https://www.science.org/doi/10.1126/science.aej3009",
+          "domain": "science.org",
+          "published": "2026-11-19",
+          "point": "# Zero-shot de novo design of a metalloenzyme ## Abstract cat/K M)/k w) of up to 3 x 10 13relative to the uncatalyzed re…",
+          "why": ""
+        },
+        {
+          "title": "ToolUniverse: an open platform for democratizing AI scientists | Nature Methods",
+          "url": "https://www.nature.com/articles/s41592-026-03412-3",
+          "domain": "nature.com",
+          "published": "2026-12-07",
+          "point": "ToolUniverse connects scientific tools and domain skills with AI models and agents that perform tasks such as hypothesis…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
