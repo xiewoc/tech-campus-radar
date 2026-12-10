@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:05:15+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 26,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：7 条，最值得看的是《Paper page - ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training》。",
+    "芯片与算力：7 条，最值得看的是《Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs》。",
+    "具身智能与机器人：4 条，最值得看的是《Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World》。",
+    "AI for Science：8 条，最值得看的是《Iterative AlphaFold2 workflow of G protein-coupled receptors using full length and trimmed sequences: a comparison with AlphaFold3 - Nature》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "Paper page - ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+          "url": "https://huggingface.co/papers/2612.09708",
+          "domain": "huggingface.co",
+          "published": "2026-12-09",
+          "point": "Papers # ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training Yifei Shen ZGCAGI zgc…",
+          "why": ""
+        },
+        {
+          "title": "[2612.10965] Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs",
+          "url": "https://arxiv.org/abs/2612.10965",
+          "domain": "arxiv.org",
+          "published": "2026-12-08",
+          "point": "# Computer Science Computation and Language \\[Submitted on 7 Dec 2026] # Title:Unlocking Native Fine-Grained Controllabi…",
+          "why": ""
+        },
+        {
+          "title": "[2612.14277v1] ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
+          "url": "https://arxiv.org/abs/2612.14277v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-09",
+          "point": "# Title:ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training | | | | --- |…",
+          "why": ""
+        },
+        {
+          "title": "[2612.10041] Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
+          "url": "https://arxiv.org/abs/2612.10041",
+          "domain": "arxiv.org",
+          "published": "2026-12-07",
+          "point": "# Computer Science Computation and Language \\[Submitted on 6 Dec 2026] # Title:Bielik 11B v3.2: Multilingual Continual P…",
+          "why": ""
+        },
+        {
+          "title": "Update-aware reasoning in an internal OpenAI model | OpenAI",
+          "url": "https://openai.com/safety-alignment/update-aware-reasoning",
+          "domain": "openai.com",
+          "published": "2026-12-08",
+          "point": "# Update-aware reasoning in an internal OpenAI model Marcus Williams and David Oks Published: December 8, 2026 During re…",
+          "why": ""
+        },
+        {
+          "title": "[2612.15445] Training LLMs to Guide Research by Studying AI Research Papers",
+          "url": "https://arxiv.org/abs/2612.15445",
+          "domain": "arxiv.org",
+          "published": "2026-12-09",
+          "point": "archive Press Enter to search · Advanced search [...] # Title:Training LLMs to Guide Research by Studying AI Research Pa…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
+          "url": "https://arxiv.org/html/2612.06132",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "# Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs ## 1. Introduction | | HBM GPUs | | | | | Non-…",
+          "why": ""
+        },
+        {
+          "title": "Speculative Decoding In AI Chips",
+          "url": "https://semiengineering.com/speculative-decoding-in-ai-chips",
+          "domain": "semiengineering.com",
+          "published": "2026-12-07",
+          "point": "- Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix) November 30, 2026 by Technic…",
+          "why": ""
+        },
+        {
+          "title": "The Future Of Memory: Where HBM Goes Next",
+          "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next",
+          "domain": "semiengineering.com",
+          "published": "2026-12-10",
+          "point": "HBM sits beside the processor on a silicon interposer. It delivers enormous bandwidth, but every bit still crosses a die…",
+          "why": ""
+        },
+        {
+          "title": "Chip Industry Week In Review",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-166",
+          "domain": "semiengineering.com",
+          "published": "2026-12-04",
+          "point": "- Entegris plans to more than double its global CMP pad manufacturing capacity by expanding its Hillsboro, Oregon, facil…",
+          "why": ""
+        },
+        {
+          "title": "Efficient Computer: A Data Flow Approach To Edge AI's Energy Problem",
+          "url": "https://semiengineering.com/efficient-computer-a-data-flow-approach-to-edge-ais-energy-problem",
+          "domain": "semiengineering.com",
+          "published": "2026-12-09",
+          "point": "A Carnegie Mellon spinout wants to power the next wave of robots, drones, and physical AI. Efficient Computer has a diff…",
+          "why": ""
+        },
+        {
+          "title": "Senior Product Architect - Data Center & Networking | NVIDIA Corporation",
+          "url": "https://jobs.nvidia.com/careers/job/893394034598-senior-product-architect-data-center-networking-us-ca-santa-clara?domain=nvidia.com",
+          "domain": "jobs.nvidia.com",
+          "published": "2026-12-09",
+          "point": "\"#000\", \"highlight-foreground-color\": \"#000\", \"highlight-hover-border-color\": \"#76b900\", \"highlight-border-color\": \"#76b…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 4 条。",
+      "items": [
+        {
+          "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+          "url": "https://arxiv.org/html/2612.11498v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-08",
+          "point": "# Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World On Humanoid…",
+          "why": ""
+        },
+        {
+          "title": "Recursive Self-Improvement in Embodied Agents:What the Robot Experiments Show",
+          "url": "https://arxiv.org/html/2612.06775v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "# Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show ## IV Choosing Tasks, Rewards, and Envi…",
+          "why": ""
+        },
+        {
+          "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+          "url": "https://arxiv.org/html/2612.13611v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-09",
+          "point": "# VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models ## 1 Introduction In summary, our contributions…",
+          "why": ""
+        },
+        {
+          "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
+          "url": "https://arxiv.org/html/2612.06981v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-04",
+          "point": "# Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety ## IV Evaluation We evaluate our appro…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Iterative AlphaFold2 workflow of G protein-coupled receptors using full length and trimmed sequences: a comparison with AlphaFold3 - Nature",
+          "url": "https://www.nature.com/articles/s41598-026-72053-5",
+          "domain": "nature.com",
+          "published": "2026-11-30",
+          "point": "\"),30,31. Additional developments include template-free predictors such as ESMFold32, further illustrating the rapidly e…",
+          "why": ""
+        },
+        {
+          "title": "Powering next-generation synthetic biology by de novo protein design - Nature",
+          "url": "https://www.nature.com/articles/s41467-026-80023-8",
+          "domain": "nature.com",
+          "published": "2026-12-06",
+          "point": "De novo protein design has emerged as an important approach to address this challenge5,6. Advances in artificial intelli…",
+          "why": ""
+        },
+        {
+          "title": "Error analysis in cryo-EM protein structure models at Protein Data Bank scale - Nature",
+          "url": "https://www.nature.com/articles/s41594-026-01950-0",
+          "domain": "nature.com",
+          "published": "2026-12-09",
+          "point": "1a; PDB 7JSN chain B17). A deep neural network trained on 2.5–5-Å maps scans the density on a 2-Å grid and predicts, at…",
+          "why": ""
+        },
+        {
+          "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN - Nature",
+          "url": "https://www.nature.com/articles/s41592-026-03313-5",
+          "domain": "nature.com",
+          "published": "2026-12-07",
+          "point": "The efficiency of NA-MPNN as a filter is enhanced by its backbone-only representation: once a candidate complex backbone…",
+          "why": ""
+        },
+        {
+          "title": "AI-driven simulation and design exploration of 2D memristive devices - Nature",
+          "url": "https://www.nature.com/articles/s43246-026-01442-0",
+          "domain": "nature.com",
+          "published": "2026-12-02",
+          "point": "Machine learning (ML) and artificial intelligence (AI)-accelerated modeling has gained traction in computational materia…",
+          "why": ""
+        },
+        {
+          "title": "AI in materials science: universal charge densities for electronic structure calculations - Nature",
+          "url": "https://www.nature.com/articles/s42256-026-01365-y",
+          "domain": "nature.com",
+          "published": "2026-12-03",
+          "point": "Nature Machine Intelligence (2026) Cite this article View saved research A graph neural network predicts the charge-dens…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
