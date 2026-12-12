@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T19:39:30+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 21,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：6 条，最值得看的是《Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs》。",
+    "芯片与算力：4 条，最值得看的是《The Future Of Memory: Where HBM Goes Next》。",
+    "具身智能与机器人：7 条，最值得看的是《Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World》。",
+    "AI for Science：4 条，最值得看的是《AI as an epistemic enhancer and its role in scientific understanding》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 6 条。",
+      "items": [
+        {
+          "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs",
+          "url": "https://arxiv.org/html/2612.10965v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-08",
+          "point": "# I Introduction However, these approaches require additional budget, efficiency, or process-supervision signals to shap…",
+          "why": ""
+        },
+        {
+          "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
+          "url": "https://arxiv.org/html/2612.11435v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-08",
+          "point": "# Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs Instead of recovering recursion at test time,…",
+          "why": ""
+        },
+        {
+          "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+          "url": "https://arxiv.org/html/2612.15396v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-10",
+          "point": "# SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs ## 1 Int…",
+          "why": ""
+        },
+        {
+          "title": "Paper page - Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+          "url": "https://huggingface.co/papers/2612.12407",
+          "domain": "huggingface.co",
+          "published": "2026-12-10",
+          "point": "# Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models ## Abstract Confir…",
+          "why": ""
+        },
+        {
+          "title": "Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One",
+          "url": "https://arxiv.org/html/2612.15785v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-09",
+          "point": "# Running a Lap Until LLMs Output the Same Word: Language Models Converge Faster and More Directly Than Humans in As One…",
+          "why": ""
+        },
+        {
+          "title": "[2612.09756] Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models",
+          "url": "https://arxiv.org/abs/2612.09756",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# Computer Science Software Engineering \\[Submitted on 6 Dec 2026] # Title:Scenarios as Modelling Unit for Grammar-Const…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 4 条。",
+      "items": [
+        {
+          "title": "The Future Of Memory: Where HBM Goes Next",
+          "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next",
+          "domain": "semiengineering.com",
+          "published": "2026-12-10",
+          "point": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the…",
+          "why": ""
+        },
+        {
+          "title": "Semiconductor Engineering Low Power-High Performance – Dec. 2026 -",
+          "url": "https://semiengineering.com/newsletter/low-power-high-performance-dec-2026",
+          "domain": "semiengineering.com",
+          "published": "2026-12-10",
+          "point": "Designing For Less Memory Memory selection, design, and interfacing are major architectural trade-offs, especially when…",
+          "why": ""
+        },
+        {
+          "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity",
+          "domain": "blogs.nvidia.com",
+          "published": "2026-12-08",
+          "point": "Perplexity’s agents run on NVIDIA GPUs in the cloud and, through Portable Computer, locally on NVIDIA DGX Spark, RTX Spa…",
+          "why": ""
+        },
+        {
+          "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation | NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation",
+          "domain": "developer.nvidia.com",
+          "published": "2026-12-08",
+          "point": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+          "url": "https://arxiv.org/html/2612.11498v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-08",
+          "point": "# Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World ## 1 Introd…",
+          "why": ""
+        },
+        {
+          "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
+          "url": "https://arxiv.org/html/2612.16041",
+          "domain": "arxiv.org",
+          "published": "2026-12-11",
+          "point": "# BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy ###### Abstract Enabling humanoid robots to pe…",
+          "why": ""
+        },
+        {
+          "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
+          "url": "https://arxiv.org/html/2612.16642",
+          "domain": "arxiv.org",
+          "published": "2026-12-11",
+          "point": "# LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints Refer to…",
+          "why": ""
+        },
+        {
+          "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+          "url": "https://arxiv.org/html/2612.17317",
+          "domain": "arxiv.org",
+          "published": "2026-12-11",
+          "point": "# CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids Refer to caption ## I Introduction…",
+          "why": ""
+        },
+        {
+          "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+          "url": "https://arxiv.org/html/2612.13611v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models ## 1 Introduction In summary, our contributions…",
+          "why": ""
+        },
+        {
+          "title": "Genius-Holo: Unified Robot Learning with Semantic World Prediction",
+          "url": "https://arxiv.org/html/2612.15208v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-10",
+          "point": "# Genius-Holo: Unified Robot Learning with Semantic World Prediction ## 4 Experiments ### 4.2 Main Result ##### LIBERO.…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 4 条。",
+      "items": [
+        {
+          "title": "AI as an epistemic enhancer and its role in scientific understanding",
+          "url": "https://arxiv.org/html/2612.15328v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-10",
+          "point": "# AI as an epistemic enhancer and its role in scientific understanding ## I AI for Science pre-deep learning Other examp…",
+          "why": ""
+        },
+        {
+          "title": "Who signs science?",
+          "url": "https://arxiv.org/html/2611.39869v1",
+          "domain": "arxiv.org",
+          "published": "2026-11-29",
+          "point": "# Who signs science? Artificial intelligence (AI) offers important opportunities to explore observations, analyse unprec…",
+          "why": ""
+        },
+        {
+          "title": "Why AI alone can’t end language inequality in science | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03959-3",
+          "domain": "nature.com",
+          "published": "2026-12-04",
+          "point": "The emergence of artificial intelligence is now being viewed by some as a remedy for this long-neglected problem. Genera…",
+          "why": ""
+        },
+        {
+          "title": "How AI is affecting science careers | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03680-1",
+          "domain": "nature.com",
+          "published": "2026-11-20",
+          "point": "- CAREER NEWS [...] # How AI is affecting science careers Is artificial intelligence putting entry-level jobs in science…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
