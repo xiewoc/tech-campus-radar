@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T17:47:27+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 14,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：2 条，最值得看的是《Introducing GPT‑6.3 Astra - OpenAI》。",
+    "芯片与算力：1 条，最值得看的是《Integration Of MicroLED Chiplets Using Fluidic Self-Assembly - Semiconductor Engineering》。",
+    "具身智能与机器人：7 条，最值得看的是《Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World》。",
+    "AI for Science：4 条，最值得看的是《AI as an epistemic enhancer and its role in scientific understanding》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 2 条。",
+      "items": [
+        {
+          "title": "Introducing GPT‑6.3 Astra - OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "domain": "openai.com",
+          "published": "2026-12-11",
+          "point": "We see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT…",
+          "why": ""
+        },
+        {
+          "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "domain": "anthropic.com",
+          "published": "2026-12-08",
+          "point": "In just under five hours, Claude found an exceptionally bright new dwarf planet candidate. It was not Planet 9, but it r…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly - Semiconductor Engineering",
+          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+          "domain": "semiengineering.com",
+          "published": "2026-12-14",
+          "point": "by Jesse Allen ### Chip Industry Week In Review 2D Tunnel FET; in-memory photonic computing; India's $13.4B Semicon 2.0;…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+          "url": "https://arxiv.org/html/2612.11498v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-08",
+          "point": "# Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World ## 1 Introd…",
+          "why": ""
+        },
+        {
+          "title": "Genius-Holo: Unified Robot Learning with Semantic World ...",
+          "url": "https://arxiv.org/html/2612.15208v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-10",
+          "point": "Gr00t n1: An open foundation model for generalist humanoid robots. ... Abot-m0: Vla foundation model for robotic manipul…",
+          "why": ""
+        },
+        {
+          "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
+          "url": "https://arxiv.org/html/2612.16642",
+          "domain": "arxiv.org",
+          "published": "2026-12-11",
+          "point": "# LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints Refer to…",
+          "why": ""
+        },
+        {
+          "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+          "url": "https://arxiv.org/html/2612.13611",
+          "domain": "arxiv.org",
+          "published": "2026-12-09",
+          "point": "# VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models ## 1 Introduction In summary, our contributions…",
+          "why": ""
+        },
+        {
+          "title": "𝚺-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+          "url": "https://arxiv.org/html/2612.18396",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# 𝚺\\Sigma-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration ## 1 Introduction actual state a…",
+          "why": ""
+        },
+        {
+          "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+          "url": "https://arxiv.org/html/2612.17317",
+          "domain": "arxiv.org",
+          "published": "2026-12-11",
+          "point": "# CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids Refer to caption ## I Introduction…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 4 条。",
+      "items": [
+        {
+          "title": "AI as an epistemic enhancer and its role in scientific understanding",
+          "url": "https://arxiv.org/html/2612.15328v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# AI as an epistemic enhancer and its role in scientific understanding ## I AI for Science pre-deep learning Other examp…",
+          "why": ""
+        },
+        {
+          "title": "System of agentic AI for the discovery of metal–organic frameworks | Nature Computational Science",
+          "url": "https://www.nature.com/articles/s43588-026-01058-x",
+          "domain": "nature.com",
+          "published": "2026-11-20",
+          "point": "# Abstract The uniqueness of our approach lies in its ability to generate large MOF structures with atomic precision, be…",
+          "why": ""
+        },
+        {
+          "title": "Who signs science?",
+          "url": "https://arxiv.org/html/2611.39869v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# Who signs science? Artificial intelligence (AI) offers important opportunities to explore observations, analyse unprec…",
+          "why": ""
+        },
+        {
+          "title": "How AI is affecting science careers | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03680-1",
+          "domain": "nature.com",
+          "published": "2026-11-20",
+          "point": "- CAREER NEWS [...] # How AI is affecting science careers Is artificial intelligence putting entry-level jobs in science…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
