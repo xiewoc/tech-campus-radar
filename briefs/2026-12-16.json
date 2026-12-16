@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T17:40:23+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 16,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：3 条，最值得看的是《ConciseQuant: Suppressing Redundant Reflectionin Post-Training Quantization for Reasoning Models》。",
+    "芯片与算力：6 条，最值得看的是《NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin | NVIDIA Technical Blog》。",
+    "具身智能与机器人：5 条，最值得看的是《CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids》。",
+    "AI for Science：2 条，最值得看的是《What 580,000 ChatGPT messages reveal about how scientists use AI | Nature》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 3 条。",
+      "items": [
+        {
+          "title": "ConciseQuant: Suppressing Redundant Reflectionin Post-Training Quantization for Reasoning Models",
+          "url": "https://arxiv.org/html/2612.24291",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "##### Report GitHub Issue Content selection saved. Describe the issue below: archive # ConciseQuant: Suppressing Redunda…",
+          "why": ""
+        },
+        {
+          "title": "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
+          "url": "https://arxiv.org/html/2612.13262v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# Evaluating Multilingual Sycophancy in Frontier Large Language Models ## 1 Introduction LLM sycophancy is broadly under…",
+          "why": ""
+        },
+        {
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "domain": "huggingface.co",
+          "published": "2026-12-15",
+          "point": "# NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs ## Why tabular data unlo…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 6 条。",
+      "items": [
+        {
+          "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin | NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin",
+          "domain": "developer.nvidia.com",
+          "published": "2026-12-14",
+          "point": "# Deriving the recipe from a latency budget ## Step 2: Plot curves for candidate deployments For each layout, we first p…",
+          "why": ""
+        },
+        {
+          "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron | NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron",
+          "domain": "developer.nvidia.com",
+          "published": "2026-12-11",
+          "point": "The NVIDIA AI Blueprint for retail shopping assistants is an open reference agent, built on the LangChain Deep Agents ha…",
+          "why": ""
+        },
+        {
+          "title": "[2612.19548] Taming AI Data Center Power Ramps With Changepoint Detection and Energy Storage Control",
+          "url": "https://arxiv.org/abs/2612.19548",
+          "domain": "arxiv.org",
+          "published": "2026-12-12",
+          "point": "archive Press Enter to search · Advanced search [...] # Title:Taming AI Data Center Power Ramps With Changepoint Detecti…",
+          "why": ""
+        },
+        {
+          "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+          "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better",
+          "domain": "blogs.nvidia.com",
+          "published": "2026-12-14",
+          "point": "* NVIDIA Account * NVIDIA Store Account Image 9 Company Blog Subscribe * Artificial IntelligenceImage 10 Inference Agent…",
+          "why": ""
+        },
+        {
+          "title": "Hardware Applications Engineering Intern, Physical AI",
+          "url": "https://jobs.nvidia.com/careers/job/893398589443?linkId=100000417498709",
+          "domain": "jobs.nvidia.com",
+          "published": "2026-12-15",
+          "point": "NVIDIA is tapping into the unlimited potential of AI. Physical AI brings sensing, computing, and actuation together in m…",
+          "why": ""
+        },
+        {
+          "title": "[2612.24686] Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+          "url": "https://arxiv.org/abs/2612.24686",
+          "domain": "arxiv.org",
+          "published": "2026-12-15",
+          "point": "archive Press Enter to search · Advanced search [...] # Title:Asymmetric Optical Broadcast Memory: Slow Fiber for Fast P…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 5 条。",
+      "items": [
+        {
+          "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+          "url": "https://arxiv.org/html/2612.17317",
+          "domain": "arxiv.org",
+          "published": "2026-12-11",
+          "point": "# CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids Refer to caption ## I Introduction…",
+          "why": ""
+        },
+        {
+          "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+          "url": "https://arxiv.org/html/2612.18079v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# A Generalist via Latent Actions for Real-World Robot Manipulation ## 2 Related work ### 2.1 Generalist robot manipulat…",
+          "why": ""
+        },
+        {
+          "title": "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
+          "url": "https://arxiv.org/html/2612.21930v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation All three pa…",
+          "why": ""
+        },
+        {
+          "title": "Visual Thought Action Model Grounding Video Foundation ...",
+          "url": "https://arxiv.org/html/2612.19032v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-11",
+          "point": "Powerful general-purpose video foundation models offer a promising source of transferable manipulation knowledge beyond…",
+          "why": ""
+        },
+        {
+          "title": "Decoupled World-to-Action Distillation for Robot ...",
+          "url": "https://arxiv.org/html/2612.23828",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "World action models improve robot control by learning to predict future scenes alongside robot actions. Experiments on L…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 2 条。",
+      "items": [
+        {
+          "title": "What 580,000 ChatGPT messages reveal about how scientists use AI | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03898-z",
+          "domain": "nature.com",
+          "published": "2026-11-30",
+          "point": "View of a lab workbench with a lab technician typing on a laptop. The image has a blue pixel vignette. OpenAI analysed m…",
+          "why": ""
+        },
+        {
+          "title": "How AI is affecting science careers | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03680-1",
+          "domain": "nature.com",
+          "published": "2026-11-20",
+          "point": "# How AI is affecting science careers Search author on: PubMed Google Scholar Is artificial intelligence putting entry-l…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
