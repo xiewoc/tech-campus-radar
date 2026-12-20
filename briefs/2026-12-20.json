@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T08:18:42+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 15,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：4 条，最值得看的是《Worldviews in Large Language Models》。",
+    "芯片与算力：1 条，最值得看的是《Integration Of MicroLED Chiplets Using Fluidic Self-Assembly - Semiconductor Engineering》。",
+    "具身智能与机器人：8 条，最值得看的是《Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation》。",
+    "AI for Science：2 条，最值得看的是《AI in Science: Early Insights》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 4 条。",
+      "items": [
+        {
+          "title": "Worldviews in Large Language Models",
+          "url": "https://arxiv.org/html/2611.22670",
+          "domain": "arxiv.org",
+          "published": "2026-12-15",
+          "point": "# Worldviews in Large Language Models ## Results ### Primal world beliefs To locate where differences from human norms a…",
+          "why": ""
+        },
+        {
+          "title": "Characterizing Communication in Distributed Large Language Model Inference",
+          "url": "https://arxiv.org/html/2612.27520",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# Characterizing Communication in Distributed Large Language Model Inference ## 4. Inference Communication This section…",
+          "why": ""
+        },
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "domain": "anthropic.com",
+          "published": "2026-12-18",
+          "point": "Skip to main content NewsResearch Policy Commitments Company Try Claude # Expanding our safeguards on AI research Publis…",
+          "why": ""
+        },
+        {
+          "title": "Daily Papers - Hugging Face",
+          "url": "https://huggingface.co/papers?q=14B+model",
+          "domain": "huggingface.co",
+          "published": "",
+          "point": "Submitted by jwhe 135 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications Halley-Lab 218 3 Su…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly - Semiconductor Engineering",
+          "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+          "domain": "semiengineering.com",
+          "published": "2026-12-14",
+          "point": "by Jesse Allen ### Chip Industry Week In Review 2D Tunnel FET; in-memory photonic computing; India's $13.4B Semicon 2.0;…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation",
+          "url": "https://arxiv.org/html/2612.23828",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "# Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation ## III Experiments ### II…",
+          "why": ""
+        },
+        {
+          "title": "[2612.25122] RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+          "url": "https://arxiv.org/abs/2612.25122",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "# Computer Science Robotics \\[Submitted on 15 Dec 2026] # Title:RoboRSIBench: Benchmarking Recursive Self-Improvement in…",
+          "why": ""
+        },
+        {
+          "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+          "url": "https://arxiv.org/html/2612.28983v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction ## 2. Related Work #### Cross-dom…",
+          "why": ""
+        },
+        {
+          "title": "[2612.24999] Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+          "url": "https://arxiv.org/abs/2612.24999",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "# Computer Science Robotics \\[Submitted on 15 Dec 2026] # Title:Hierarchical Policy Learning for Dexterous Manipulation:…",
+          "why": ""
+        },
+        {
+          "title": "1 Introduction",
+          "url": "https://arxiv.org/html/2612.26252",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# 2 Related Work #### Generalist multimodal embodied agent benchmarks. EmbodiedBench \\ evaluates multimodal LLMs across…",
+          "why": ""
+        },
+        {
+          "title": "[2612.23596] Super Visual Mimic: Learning Perceptive Humanoid Control in Hours",
+          "url": "https://arxiv.org/abs/2612.23596",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "# Computer Science Robotics \\[Submitted on 15 Dec 2026] # Title:Super Visual Mimic: Learning Perceptive Humanoid Control…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 2 条。",
+      "items": [
+        {
+          "title": "AI in Science: Early Insights",
+          "url": "https://arxiv.org/html/2609.28504",
+          "domain": "arxiv.org",
+          "published": "2026-12-15",
+          "point": "# 1 Introduction (2026)), an inventory of over 22,000 specialized AI models and tools across academic disciplines from p…",
+          "why": ""
+        },
+        {
+          "title": "Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks | Nature Computational Science",
+          "url": "https://www.nature.com/articles/s43588-026-01093-8",
+          "domain": "nature.com",
+          "published": "2026-12-17",
+          "point": "# Abstract The success of AlphaFold 3 marked a pivotal moment in science, demonstrating that artificial intelligence can…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
