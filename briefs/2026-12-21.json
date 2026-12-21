@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T08:51:29+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 16,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：6 条，最值得看的是《ConciseQuant: Suppressing Redundant Reflectionin Post-Training Quantization for Reasoning Models》。",
+    "芯片与算力：2 条，最值得看的是《HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference》。",
+    "具身智能与机器人：6 条，最值得看的是《HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction》。",
+    "AI for Science：2 条，最值得看的是《AI in Science: Early Insights》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 6 条。",
+      "items": [
+        {
+          "title": "ConciseQuant: Suppressing Redundant Reflectionin Post-Training Quantization for Reasoning Models",
+          "url": "https://arxiv.org/html/2612.24291",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "# ConciseQuant: Suppressing Redundant Reflection in Post-Training Quantization for Reasoning Models ###### Abstract Low-…",
+          "why": ""
+        },
+        {
+          "title": "Daily Papers - Hugging Face",
+          "url": "https://huggingface.co/papers?q=OPSD",
+          "domain": "huggingface.co",
+          "published": "2026-12-16",
+          "point": "# OPSD Compresses What RLVR Teaches: A Post-RL Compaction Stage for Reasoning Models On-Policy Self-Distillation (OPSD)…",
+          "why": ""
+        },
+        {
+          "title": "When Experimental Economics Meets Large Language Models: Evidence-based Tactics",
+          "url": "https://arxiv.org/html/2505.21371v3",
+          "domain": "arxiv.org",
+          "published": "2026-12-15",
+          "point": "# Appendix C LLMs: An Overview ## C.2 How to Type LLMs Although unimodal models often excel at tasks where input and out…",
+          "why": ""
+        },
+        {
+          "title": "Worldviews in Large Language Models",
+          "url": "https://arxiv.org/html/2611.22670",
+          "domain": "arxiv.org",
+          "published": "2026-12-15",
+          "point": "# Worldviews in Large Language Models ## Results ### Primal world beliefs To locate where differences from human norms a…",
+          "why": ""
+        },
+        {
+          "title": "[2612.27167] Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+          "url": "https://arxiv.org/abs/2612.27167",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# Computer Science Computation and Language \\[Submitted on 16 Dec 2026] # Title:Object-side Representation Engineering:…",
+          "why": ""
+        },
+        {
+          "title": "Daily Papers - Hugging Face",
+          "url": "https://huggingface.co/papers?q=14B+model",
+          "domain": "huggingface.co",
+          "published": "",
+          "point": "Submitted by jwhe 135 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications Halley-Lab 218 3 Su…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 2 条。",
+      "items": [
+        {
+          "title": "HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference",
+          "url": "https://arxiv.org/html/2502.03589",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference ## 1. Introducti…",
+          "why": ""
+        },
+        {
+          "title": "Hardware Overview — DGX Spark User Guide",
+          "url": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+          "domain": "docs.nvidia.com",
+          "published": "2026-12-16",
+          "point": "# Hardware Overview # Hardware Overview# Powered by the NVIDIA Grace Blackwell architecture, DGX Spark enables developer…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 6 条。",
+      "items": [
+        {
+          "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
+          "url": "https://arxiv.org/html/2612.26246v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction ###### Abstract Tea…",
+          "why": ""
+        },
+        {
+          "title": "Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation",
+          "url": "https://arxiv.org/html/2612.23828",
+          "domain": "arxiv.org",
+          "published": "2026-12-15",
+          "point": "# Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation ## III Experiments ### II…",
+          "why": ""
+        },
+        {
+          "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+          "url": "https://arxiv.org/html/2612.28983v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction ## 2. Related Work #### Cross-dom…",
+          "why": ""
+        },
+        {
+          "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
+          "url": "https://arxiv.org/html/2612.26796",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# ![\\[Uncaptioned image\\]](2612.26796v1/Picture1.png) Integrating Large Language Models with Decentralized Robotic Contr…",
+          "why": ""
+        },
+        {
+          "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+          "url": "https://arxiv.org/html/2612.24210v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "# Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality An initial offline implementa…",
+          "why": ""
+        },
+        {
+          "title": "One Small Step Toward Scaling Whole-Body Dexterous Humanoid ...",
+          "url": "https://arxiv.org/html/2612.23185",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "One Small Step Toward Scaling Whole-Body Dexterous Humanoid",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 2 条。",
+      "items": [
+        {
+          "title": "AI in Science: Early Insights",
+          "url": "https://arxiv.org/html/2609.28504",
+          "domain": "arxiv.org",
+          "published": "2026-12-15",
+          "point": "# 1 Introduction (2026)), an inventory of over 22,000 specialized AI models and tools across academic disciplines from p…",
+          "why": ""
+        },
+        {
+          "title": "An AlphaFold moment for chemistry? | Science | AAAS",
+          "url": "https://www.science.org/content/article/alphafold-moment-chemistry",
+          "domain": "science.org",
+          "published": "2026-12-17",
+          "point": "Now a company is betting that the path leading to AlphaFold can work for chemistry too. Deep Principle, a startup that b…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
