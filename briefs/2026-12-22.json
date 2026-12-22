@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T10:57:43+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 3,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：1 条，最值得看的是《Daily Papers - Hugging Face》。",
+    "具身智能与机器人：1 条，最值得看的是《From Episodic to Continual Robot-Use Agentsfor Long-Horizon Mobile Manipulation》。",
+    "AI for Science：1 条，最值得看的是《Template-based RNA structure prediction advanced through a blind code competition | Nature Methods》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "Daily Papers - Hugging Face",
+          "url": "https://huggingface.co/papers?q=14B+model",
+          "domain": "huggingface.co",
+          "published": "",
+          "point": "Submitted by jwhe 135 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications Halley-Lab 218 3 Su…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 0 条。",
+      "items": []
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "From Episodic to Continual Robot-Use Agentsfor Long-Horizon Mobile Manipulation",
+          "url": "https://arxiv.org/html/2612.31068",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation 85.0% and 87.5% with adapted 3D-Mem a…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 1 条。",
+      "items": [
+        {
+          "title": "Template-based RNA structure prediction advanced through a blind code competition | Nature Methods",
+          "url": "https://www.nature.com/articles/s41592-026-03293-6",
+          "domain": "nature.com",
+          "published": "2026-12-21",
+          "point": "# Results ## Blind evaluation on previously unreleased targets f,g, Overlays of the cryo-EM structure for the monomer fr…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
