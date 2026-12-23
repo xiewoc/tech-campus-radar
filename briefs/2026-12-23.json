@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T09:53:59+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 27,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：8 条，最值得看的是《Anthropic’s alignment training interventions》。",
+    "芯片与算力：4 条，最值得看的是《DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads》。",
+    "具身智能与机器人：7 条，最值得看的是《Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming》。",
+    "AI for Science：8 条，最值得看的是《Conformational ensemble prediction for multidomain proteins and complexes - Nature》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Anthropic’s alignment training interventions",
+          "url": "https://alignment.anthropic.com/training/interventions",
+          "domain": "alignment.anthropic.com",
+          "published": "2026-12-21",
+          "point": "# Anthropic’s alignment training interventions ## 3Supervised fine-tuning (SFT) ### 3.2Alignment transcripts * Synthetic…",
+          "why": ""
+        },
+        {
+          "title": "InferBench: Open-source LLM Inference Benchmarking and Correctness Aware Evaluation Framework - Show and Tell - Hugging Face Forums",
+          "url": "https://discuss.huggingface.co/t/inferbench-open-source-llm-inference-benchmarking-and-correctness-aware-evaluation-framework/194348",
+          "domain": "discuss.huggingface.co",
+          "published": "2026-12-22",
+          "point": "/span link itemprop=\"mainEntityOfPage\" href=\" span class=\"crawler-post-infos\" time datetime='2026-12-22T06:15:49Z' class…",
+          "why": ""
+        },
+        {
+          "title": "Paper page - Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+          "url": "https://huggingface.co/papers/2612.28290",
+          "domain": "huggingface.co",
+          "published": "2026-12-18",
+          "point": "Papers # Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis Siqi Miao go…",
+          "why": ""
+        },
+        {
+          "title": "[2612.31723] Big Model, Fixed GPUs: Multi-GPU LLM Inference That Fits, Runs Fast, and Stays Accurate",
+          "url": "https://arxiv.org/abs/2612.31723",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# Title:Big Model, Fixed GPUs: Multi-GPU LLM Inference That Fits, Runs Fast, and Stays Accurate | | | | --- | --- | | Su…",
+          "why": ""
+        },
+        {
+          "title": "Sharing our current approach to aligning Claude",
+          "url": "https://www.anthropic.com/research/aligning-claude",
+          "domain": "anthropic.com",
+          "published": "2026-12-21",
+          "point": "# Sharing our current approach to aligning Claude Our first report provides an overview of our alignment training method…",
+          "why": ""
+        },
+        {
+          "title": "[2612.32382] Learning to Scale at Test Time: RL from LLM Feedback Loops",
+          "url": "https://arxiv.org/abs/2612.32382",
+          "domain": "arxiv.org",
+          "published": "2026-12-19",
+          "point": "archive Press Enter to search · Advanced search [...] # Title:Learning to Scale at Test Time: RL from LLM Feedback Loops…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 4 条。",
+      "items": [
+        {
+          "title": "DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads",
+          "url": "https://arxiv.org/html/2612.30573",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads ## 2. Background ### 2.1. Heterogeneous Acce…",
+          "why": ""
+        },
+        {
+          "title": "HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference",
+          "url": "https://arxiv.org/html/2502.03589",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference ## 1. Introducti…",
+          "why": ""
+        },
+        {
+          "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
+          "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained",
+          "domain": "semiengineering.com",
+          "published": "2026-12-22",
+          "point": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. AI…",
+          "why": ""
+        },
+        {
+          "title": "Senior Manager, ASIC Chip Engineering | NVIDIA Corporation",
+          "url": "https://jobs.nvidia.com/careers/job/893396905641?domain=nvidia.com&hl=zh-CN",
+          "domain": "jobs.nvidia.com",
+          "published": "2026-12-18",
+          "point": "\"schoolcarleton\": \"schoolcarleton\", \"schoolcasewestern\": \"schoolcasewestern\", \"schoolcentralfl\": \"schoolcentralfl\", \"sch…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+          "url": "https://arxiv.org/html/2612.35217",
+          "domain": "arxiv.org",
+          "published": "2026-12-22",
+          "point": "# 1. Introduction To investigate these questions, we deployed our situated red-teaming protocol in a two-week campaign i…",
+          "why": ""
+        },
+        {
+          "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+          "url": "https://arxiv.org/html/2612.31359",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis We propose ResetBot, an agentic approach to learning…",
+          "why": ""
+        },
+        {
+          "title": "Extending Behavior Foundation Models for Interaction-Aware Humanoid Control",
+          "url": "https://arxiv.org/html/2612.26057",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# Extending Behavior Foundation Models for Interaction-Aware Humanoid Control ## I Introduction In this scheme, we delin…",
+          "why": ""
+        },
+        {
+          "title": "A Cross-Embodiment Agent forHumanoid Loco-Manipulation",
+          "url": "https://arxiv.org/html/2612.35138",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# A Cross-Embodiment Agent for Humanoid Loco-Manipulation Humanoid Loco-Manipulation ![\\[Uncaptioned image\\]]() ![\\[Unca…",
+          "why": ""
+        },
+        {
+          "title": "Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators",
+          "url": "https://arxiv.org/html/2612.30328v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators ## 1 Int…",
+          "why": ""
+        },
+        {
+          "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
+          "url": "https://arxiv.org/html/2612.26796",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# ![\\[Uncaptioned image\\]](2612.26796v1/Picture1.png) Integrating Large Language Models with Decentralized Robotic Contr…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Conformational ensemble prediction for multidomain proteins and complexes - Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11440-4",
+          "domain": "nature.com",
+          "published": "2026-12-16",
+          "point": "The combined capability for validation and generative design represents an untapped engineering space that takes advanta…",
+          "why": ""
+        },
+        {
+          "title": "Mixture of experts enables efficient, effective and interpretable protein representation - Nature",
+          "url": "https://www.nature.com/articles/s41592-026-03410-5",
+          "domain": "nature.com",
+          "published": "2026-12-15",
+          "point": "Finally, we evaluated ProteinMoE on seven developability-related tasks, including predictions of protein solubility, sta…",
+          "why": ""
+        },
+        {
+          "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them - Nature",
+          "url": "https://www.nature.com/articles/d41586-026-04156-y",
+          "domain": "nature.com",
+          "published": "2026-12-17",
+          "point": "Add us to your favourites on Google View saved research Leading artificial-intelligence company Anthropic has unveiled h…",
+          "why": ""
+        },
+        {
+          "title": "Building trustworthy AI for materials discovery from autonomous laboratories to Z -scores - Nature",
+          "url": "https://www.nature.com/articles/s43588-026-01077-8",
+          "domain": "nature.com",
+          "published": "2026-12-18",
+          "point": "Show authors _Nature Computational Science_ (2026) Cite this article Save article View saved research ## Abstract Accele…",
+          "why": ""
+        },
+        {
+          "title": "electrocatalysis research through a human–AI–automation framework - Nature",
+          "url": "https://www.nature.com/articles/s44286-026-00484-y",
+          "domain": "nature.com",
+          "published": "2026-12-11",
+          "point": "Conversely, AI has advanced computational materials discovery through property prediction, machine-learned interatomic p…",
+          "why": ""
+        },
+        {
+          "title": "Towards engineering and understanding biomolecular systems - Nature",
+          "url": "https://www.nature.com/articles/s43588-026-01116-4",
+          "domain": "nature.com",
+          "published": "2026-12-18",
+          "point": "Advances in computational methods have contributed to notable progress in our ability to identify the underlying mechani…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
