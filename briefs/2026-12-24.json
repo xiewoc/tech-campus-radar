@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:06:38+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 30,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：8 条，最值得看的是《Introducing gpt-oss | OpenAI》。",
+    "芯片与算力：8 条，最值得看的是《Breaking The Memory Wall: How HBM Powers AI Data Centers》。",
+    "具身智能与机器人：7 条，最值得看的是《HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own》。",
+    "AI for Science：7 条，最值得看的是《AI-designed molecules look impressive. How often do they work? | Nature》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Introducing gpt-oss | OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-oss?ref=blog.runc.ai",
+          "domain": "openai.com",
+          "published": "2026-12-18",
+          "point": "# Introducing gpt-oss ## Post-training The models were post-trained using a similar process as used for o4-mini, includi…",
+          "why": ""
+        },
+        {
+          "title": "LLM Reasoning, Post-training & Alignment (Part 2) - a Ujjwal-Tyagi Collection",
+          "url": "https://huggingface.co/collections/Ujjwal-Tyagi/llm-reasoning-post-training-and-alignment-part-2",
+          "domain": "huggingface.co",
+          "published": "2026-12-21",
+          "point": "TurnSight: Turn-Level Hindsight Self-Distillation for Tool-Integrated Reasoning Paper • 2608.04007 • Published Aug 4 • 7…",
+          "why": ""
+        },
+        {
+          "title": "LLM Reasoning, Post-training & Alignment - a Ujjwal-Tyagi Collection",
+          "url": "https://huggingface.co/collections/Ujjwal-Tyagi/llm-reasoning-post-training-and-alignment",
+          "domain": "huggingface.co",
+          "published": "2026-12-21",
+          "point": "LongVT: Incentivizing \"Thinking with Long Videos\" via Native Tool Calling Paper • 2511.20785 • Published Nov 25, 2025 •…",
+          "why": ""
+        },
+        {
+          "title": "Reasoning models struggle to control their chains of thought, and that’s good | OpenAI",
+          "url": "https://press@openai.com/index/reasoning-models-chain-of-thought-controllability",
+          "domain": "press@openai.com",
+          "published": "2026-12-18",
+          "point": "# Reasoning models struggle to control their chains of thought, and that’s good These reasoning traces can provide valua…",
+          "why": ""
+        },
+        {
+          "title": "Evaluating chain-of-thought monitorability | OpenAI",
+          "url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
+          "domain": "openai.com",
+          "published": "2026-12-21",
+          "point": "# Evaluating chain-of-thought monitorability Modern reasoning models, such as GPT‑5 Thinking, generate an explicit chain…",
+          "why": ""
+        },
+        {
+          "title": "Proposal: Using Unvocalized Arabic (Without Harakat) as a Compressed, Root-Based Internal Reasoning Language for LLMs - Research - Hugging Face Forums",
+          "url": "https://discuss.huggingface.co/t/proposal-using-unvocalized-arabic-without-harakat-as-a-compressed-root-based-internal-reasoning-language-for-llms/194257",
+          "domain": "discuss.huggingface.co",
+          "published": "2026-12-20",
+          "point": "This creates two major bottlenecks, especially for local deployment on consumer hardware (e.g., GPUs with 4GB VRAM): /p…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+          "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers",
+          "domain": "semiengineering.com",
+          "published": "2026-12-17",
+          "point": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. For decades, computing perform…",
+          "why": ""
+        },
+        {
+          "title": "H200 GPU | NVIDIA",
+          "url": "https://www.nvidia.com/en-us/data-center/h200",
+          "domain": "nvidia.com",
+          "published": "2026-12-17",
+          "point": "# NVIDIA H200 GPU Supercharging AI and HPC workloads. ## The GPU for Generative AI and HPC The NVIDIA H200 GPU superchar…",
+          "why": ""
+        },
+        {
+          "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+          "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems",
+          "domain": "semiengineering.com",
+          "published": "2026-12-17",
+          "point": "- 10x faster simulation: how the MultiFront distributed solver, GPU acceleration and PrimeMesh remove runtime and memory…",
+          "why": ""
+        },
+        {
+          "title": "DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads",
+          "url": "https://arxiv.org/html/2612.30573v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads We evaluate diverse AI workloads to demonstr…",
+          "why": ""
+        },
+        {
+          "title": "Racer2: Proving AI Kernels Equivalent Across Hardware Vendors",
+          "url": "https://arxiv.org/html/2612.32508v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-19",
+          "point": "# Racer2: Proving AI Kernels Equivalent Across Hardware Vendors ## 1 Introduction Two trends are reshaping how AI models…",
+          "why": ""
+        },
+        {
+          "title": "DIC: Decoupling GPU-Initiated Communicationfrom RNIC Control Interfaces",
+          "url": "https://arxiv.org/html/2612.28874",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces ## 1 Introduction To submit, the GPU code nee…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
+          "url": "https://arxiv.org/html/2612.36163",
+          "domain": "arxiv.org",
+          "published": "2026-12-23",
+          "point": "# HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own ## II Related Work ### II-C Orchestrating Physical…",
+          "why": ""
+        },
+        {
+          "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+          "url": "https://arxiv.org/html/2612.35217",
+          "domain": "arxiv.org",
+          "published": "2026-12-22",
+          "point": "# 1. Introduction To investigate these questions, we deployed our situated red-teaming protocol in a two-week campaign i…",
+          "why": ""
+        },
+        {
+          "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+          "url": "https://arxiv.org/html/2612.26742v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation ###### Abstract Robo…",
+          "why": ""
+        },
+        {
+          "title": "Intel's VP of robotics on how physical AI can move from demos to deployments - The Robot Report",
+          "url": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala",
+          "domain": "therobotreport.com",
+          "published": "2026-12-17",
+          "point": "# Intel’s VP of robotics on how physical AI can move from demos to deployments ## How do you advise customers on choosin…",
+          "why": ""
+        },
+        {
+          "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+          "url": "https://arxiv.org/html/2612.26425",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators ## 1 Introduction Meanwhile, models c…",
+          "why": ""
+        },
+        {
+          "title": "Why scaling robotics in 2027 requires more than AI",
+          "url": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai",
+          "domain": "therobotreport.com",
+          "published": "2026-12-22",
+          "point": "# Why scaling robotics in 2027 requires more than AI · 5 min read Sponsored Two Locus Array robots at work. Locus has lo…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 7 条。",
+      "items": [
+        {
+          "title": "AI-designed molecules look impressive. How often do they work? | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03887-2",
+          "domain": "nature.com",
+          "published": "2026-12-01",
+          "point": "View author publications Search author on: PubMed Google Scholar Email Bluesky Facebook LinkedIn Reddit Whatsapp X Add u…",
+          "why": ""
+        },
+        {
+          "title": "Browse Articles | Nature Computational Science",
+          "url": "https://www.nature.com/natcomputsci/articles",
+          "domain": "nature.com",
+          "published": "2026-12-18",
+          "point": "Welcome to the machine, a new era in enhanced sampling of rare events Rare events in biomolecules remain difficult to si…",
+          "why": ""
+        },
+        {
+          "title": "Efficient Protein Structure Prediction from Desktop to Data Center with OpenFold-TRT | Computational and Structural Biotechnology Journal",
+          "url": "https://spj.science.org/doi/10.34133/csbj.0242",
+          "domain": "spj.science.org",
+          "published": "2026-12-11",
+          "point": "# Efficient Protein Structure Prediction from Desktop to Data Center with OpenFold-TRT ## Introduction In 1973, Anfinsen…",
+          "why": ""
+        },
+        {
+          "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+          "url": "https://arxiv.org/html/2612.27911",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery All assessments are avail…",
+          "why": ""
+        },
+        {
+          "title": "M3Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design",
+          "url": "https://arxiv.org/html/2612.23037",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "# M3Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design ## 1 Introduction This dis…",
+          "why": ""
+        },
+        {
+          "title": "Mesoporous Nanozymes: Structure–Kinetics Tuning for the Biomedical Microenvironment | Research",
+          "url": "https://spj.science.org/doi/10.34133/research.1485",
+          "domain": "spj.science.org",
+          "published": "2026-12-09",
+          "point": "# Mesoporous Nanozymes: Structure–Kinetics Tuning for the Biomedical Microenvironment ## Abstract This work presents a f…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
