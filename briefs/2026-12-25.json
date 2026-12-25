@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T10:00:33+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 32,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：8 条，最值得看的是《Tools Inside-Out: Improving Post-Training ofLarge Language Models for Function Calling》。",
+    "芯片与算力：8 条，最值得看的是《Design convalidato per le fabbriche IA | NVIDIA》。",
+    "具身智能与机器人：8 条，最值得看的是《HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own》。",
+    "AI for Science：8 条，最值得看的是《AI-designed molecules look impressive. How often do they work? | Nature》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Tools Inside-Out: Improving Post-Training ofLarge Language Models for Function Calling",
+          "url": "https://arxiv.org/html/2612.35696v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-21",
+          "point": "# Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling ## 1 Introduction On the Berke…",
+          "why": ""
+        },
+        {
+          "title": "LLM Reasoning, Post-training & Alignment (Part 2) - a Ujjwal-Tyagi Collection",
+          "url": "https://huggingface.co/collections/Ujjwal-Tyagi/llm-reasoning-post-training-and-alignment-part-2",
+          "domain": "huggingface.co",
+          "published": "2026-12-21",
+          "point": "TurnSight: Turn-Level Hindsight Self-Distillation for Tool-Integrated Reasoning Paper • 2608.04007 • Published Aug 4 • 7…",
+          "why": ""
+        },
+        {
+          "title": "LLM Reasoning, Post-training & Alignment - a Ujjwal-Tyagi Collection",
+          "url": "https://huggingface.co/collections/Ujjwal-Tyagi/llm-reasoning-post-training-and-alignment",
+          "domain": "huggingface.co",
+          "published": "2026-12-21",
+          "point": "LongVT: Incentivizing \"Thinking with Long Videos\" via Native Tool Calling Paper • 2511.20785 • Published Nov 25, 2025 •…",
+          "why": ""
+        },
+        {
+          "title": "Reasoning models struggle to control their chains of thought, and that’s good | OpenAI",
+          "url": "https://press@openai.com/index/reasoning-models-chain-of-thought-controllability",
+          "domain": "press@openai.com",
+          "published": "2026-12-18",
+          "point": "# Reasoning models struggle to control their chains of thought, and that’s good These reasoning traces can provide valua…",
+          "why": ""
+        },
+        {
+          "title": "Evaluating chain-of-thought monitorability | OpenAI",
+          "url": "https://openai.com/index/evaluating-chain-of-thought-monitorability",
+          "domain": "openai.com",
+          "published": "2026-12-21",
+          "point": "# Evaluating chain-of-thought monitorability Modern reasoning models, such as GPT‑5 Thinking, generate an explicit chain…",
+          "why": ""
+        },
+        {
+          "title": "Difficulty-Aware Inference-Time Steering for Large Language Models",
+          "url": "https://arxiv.org/html/2612.27847",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# Difficulty-Aware Inference-Time Steering for Large Language Models ## 1 Introduction Such interventions have shown eff…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Design convalidato per le fabbriche IA | NVIDIA",
+          "url": "https://www.nvidia.com/it-it/solutions/ai-factories/reference-design",
+          "domain": "nvidia.com",
+          "published": "2026-12-20",
+          "point": "# Design di riferimento NVIDIA Enterprise AI Factory ## La fabbrica di intelligenza artificiale (IA) di NVIDIA promuove…",
+          "why": ""
+        },
+        {
+          "title": "Reference Design for Enterprise AI Factories | NVIDIA",
+          "url": "https://www.nvidia.com/en-eu/solutions/ai-factories/reference-design",
+          "domain": "nvidia.com",
+          "published": "2026-12-19",
+          "point": "# NVIDIA Enterprise AI Factory Reference Design ## Successfully Deploy Enterprise AI Factories on Premises ### Purpose-B…",
+          "why": ""
+        },
+        {
+          "title": "Overview — Aerial CUDA-Accelerated RAN",
+          "url": "https://docs.nvidia.com/aerial/cuda-accelerated-ran/latest/overview.html",
+          "domain": "docs.nvidia.com",
+          "published": "2026-12-22",
+          "point": "# Overview ## Hardware Architecture ## Hardware Architecture# ACAR runs on general purpose NVIDIA accelerated computing…",
+          "why": ""
+        },
+        {
+          "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+          "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory",
+          "domain": "semiengineering.com",
+          "published": "2026-12-18",
+          "point": "Hot Chips 2026: Thinner dies, more TSV area, thermal dissipation, and limited manufacturing capacity make HBM scaling mu…",
+          "why": ""
+        },
+        {
+          "title": "2026 In Review: Faster Design, Harder To Trust",
+          "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust",
+          "domain": "semiengineering.com",
+          "published": "2026-12-22",
+          "point": "At the same time, physical limits became harder to ignore. Power and cooling capped data center growth, memory shortages…",
+          "why": ""
+        },
+        {
+          "title": "DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads",
+          "url": "https://arxiv.org/html/2612.30573v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-18",
+          "point": "# DYNAMO: An Elastic Architecture for Acceleration of Emerging AI Workloads We evaluate diverse AI workloads to demonstr…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
+          "url": "https://arxiv.org/html/2612.36163",
+          "domain": "arxiv.org",
+          "published": "2026-12-23",
+          "point": "# HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own ## II Related Work ### II-C Orchestrating Physical…",
+          "why": ""
+        },
+        {
+          "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+          "url": "https://arxiv.org/html/2612.35217v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# 1. Introduction To investigate these questions, we deployed our situated red-teaming protocol in a two-week campaign i…",
+          "why": ""
+        },
+        {
+          "title": "LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control",
+          "url": "https://arxiv.org/html/2612.39159v1",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control ###### Abstract B…",
+          "why": ""
+        },
+        {
+          "title": "[2612.31577] Scaling Embodiments for Robot Manipulation",
+          "url": "https://arxiv.org/abs/2612.31577",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "# Computer Science Robotics \\[Submitted on 18 Dec 2026] # Title:Scaling Embodiments for Robot Manipulation View PDF HTML…",
+          "why": ""
+        },
+        {
+          "title": "Ego2Dex: Learning Dexterous Manipulation through Shared Human–Robot Hand Latents",
+          "url": "https://arxiv.org/html/2612.39252",
+          "domain": "arxiv.org",
+          "published": "2026-12-24",
+          "point": "# Ego2Dex: Learning Dexterous Manipulation through Shared Human–Robot Hand Latents ## 1 Introduction Refer to caption ##…",
+          "why": ""
+        },
+        {
+          "title": "Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation",
+          "url": "https://arxiv.org/html/2612.33920",
+          "domain": "arxiv.org",
+          "published": "2026-12-21",
+          "point": "# Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation ## 2 Related Work ### 2.…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "AI-designed molecules look impressive. How often do they work? | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03887-2",
+          "domain": "nature.com",
+          "published": "2026-12-01",
+          "point": "View author publications Search author on: PubMed Google Scholar Email Bluesky Facebook LinkedIn Reddit Whatsapp X Add u…",
+          "why": ""
+        },
+        {
+          "title": "AlphaFolding: 4D Diffusion for Dynamic Protein Structure Prediction with Reference and Motion Guidance",
+          "url": "https://arxiv.org/html/2408.12419v4",
+          "domain": "arxiv.org",
+          "published": "",
+          "point": "##### Report GitHub Issue Content selection saved. Describe the issue below: archive # AlphaFolding: 4D Diffusion for Dy…",
+          "why": ""
+        },
+        {
+          "title": "Efficient Protein Structure Prediction from Desktop to Data Center with OpenFold-TRT | Computational and Structural Biotechnology Journal",
+          "url": "https://spj.science.org/doi/10.34133/csbj.0242",
+          "domain": "spj.science.org",
+          "published": "2026-12-11",
+          "point": "# Efficient Protein Structure Prediction from Desktop to Data Center with OpenFold-TRT ## Introduction In 1973, Anfinsen…",
+          "why": ""
+        },
+        {
+          "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+          "url": "https://arxiv.org/html/2612.27911",
+          "domain": "arxiv.org",
+          "published": "2026-12-17",
+          "point": "# Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery All assessments are avail…",
+          "why": ""
+        },
+        {
+          "title": "M3Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design",
+          "url": "https://arxiv.org/html/2612.23037",
+          "domain": "arxiv.org",
+          "published": "2026-12-16",
+          "point": "# M3Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design ## 1 Introduction This dis…",
+          "why": ""
+        },
+        {
+          "title": "Welcome to the machine, a new era in enhanced sampling of rare events | Nature Computational Science",
+          "url": "https://www.nature.com/articles/s43588-026-01098-3",
+          "domain": "nature.com",
+          "published": "2026-12-18",
+          "point": "# Abstract Rare molecular transitions are central to chemical and biological reactions. Enhanced-sampling methods have b…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
