@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:04:56+08:00",
+  "engine": "tavily",
+  "stats": {
+    "topics": 4,
+    "ok_topics": 4,
+    "items": 32,
+    "duplicates_removed": 0,
+    "engine": "tavily"
+  },
+  "overview": [
+    "大模型与推理：8 条，最值得看的是《Polyphase Looped Language Models》。",
+    "芯片与算力：8 条，最值得看的是《Characterizing and Optimizing LLM Serving on Chiplet GPUs》。",
+    "具身智能与机器人：8 条，最值得看的是《DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation》。",
+    "AI for Science：8 条，最值得看的是《AI as an epistemic enhancer and its role in scientific understanding》。"
+  ],
+  "topics": [
+    {
+      "name": "大模型与推理",
+      "query": "large language model reasoning inference post-training research",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Polyphase Looped Language Models",
+          "url": "https://arxiv.org/html/2612.39608",
+          "domain": "arxiv.org",
+          "published": "2026-12-24",
+          "point": "# Polyphase Looped Language Models ## 1 Introduction A language model is pretrained to predict the next token of broad t…",
+          "why": ""
+        },
+        {
+          "title": "Introducing gpt-oss | OpenAI",
+          "url": "https://press@openai.com/index/introducing-gpt-oss",
+          "domain": "press@openai.com",
+          "published": "2026-12-22",
+          "point": "# Introducing gpt-oss ## Post-training The models were post-trained using a similar process as used for o4-mini, includi…",
+          "why": ""
+        },
+        {
+          "title": "Experts, Generalists, or Distillation?Reinforcement Learning Post-TrainingRecipes for Planning",
+          "url": "https://arxiv.org/html/2612.36734v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-23",
+          "point": "# Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning ###### Abstract Large…",
+          "why": ""
+        },
+        {
+          "title": "Evaluating chain-of-thought monitorability | OpenAI",
+          "url": "http://openai.com/index/evaluating-chain-of-thought-monitorability",
+          "domain": "openai.com",
+          "published": "2026-12-23",
+          "point": "# Evaluating chain-of-thought monitorability Modern reasoning models, such as GPT‑5 Thinking, generate an explicit chain…",
+          "why": ""
+        },
+        {
+          "title": "LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model",
+          "url": "https://arxiv.org/html/2612.37338v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-23",
+          "point": "# LOGOS v1.5: Integrating Scientific and Natural Languages in a Unified Foundation Model Organized around cross-language…",
+          "why": ""
+        },
+        {
+          "title": "Nesterov Policy Optimization",
+          "url": "https://arxiv.org/html/2612.41057v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-24",
+          "point": "# Nesterov Policy Optimization ###### Abstract Reinforcement learning (RL) with verifiable rewards substantially improve…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "芯片与算力",
+      "query": "AI chip GPU HBM accelerator datacenter architecture",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+          "url": "https://arxiv.org/html/2612.39729",
+          "domain": "arxiv.org",
+          "published": "2026-12-24",
+          "point": "# Characterizing and Optimizing LLM Serving on Chiplet GPUs ## 1 Introduction However, existing serving systems largely…",
+          "why": ""
+        },
+        {
+          "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
+          "url": "https://arxiv.org/html/2612.38243",
+          "domain": "arxiv.org",
+          "published": "2026-12-23",
+          "point": "# DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation ## IV DynAI System Design ### IV-D DynAI-…",
+          "why": ""
+        },
+        {
+          "title": "Duet-SpMM: Co-Designing Sparse Formats and Hierarchical Workload Partitioning for NPUs",
+          "url": "https://arxiv.org/html/2612.37080",
+          "domain": "arxiv.org",
+          "published": "2026-12-22",
+          "point": "# Duet-SpMM: Co-Designing Sparse Formats and Hierarchical Workload Partitioning for NPUs ## 2. Background and Motivation…",
+          "why": ""
+        },
+        {
+          "title": "1 Introduction",
+          "url": "https://arxiv.org/html/2612.37149",
+          "domain": "arxiv.org",
+          "published": "2026-12-23",
+          "point": "# 1 Introduction The bottleneck is the trip to off-chip memory (on a GPU, the HBM, once the matrix exceeds the caches),…",
+          "why": ""
+        },
+        {
+          "title": "2026 In Review: Faster Design, Harder To Trust",
+          "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust",
+          "domain": "semiengineering.com",
+          "published": "2026-12-22",
+          "point": "At the same time, physical limits became harder to ignore. Power and cooling capped data center growth, memory shortages…",
+          "why": ""
+        },
+        {
+          "title": "TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving",
+          "url": "https://arxiv.org/html/2612.39491",
+          "domain": "arxiv.org",
+          "published": "2026-12-24",
+          "point": "# TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving ## 3. Motivation ### 3.1. Why Exist…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "具身智能与机器人",
+      "query": "embodied AI humanoid robot foundation model manipulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+          "url": "https://arxiv.org/html/2612.35449v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-22",
+          "point": "# DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation ## 3 Model ### 3.1 Overall Architecture…",
+          "why": ""
+        },
+        {
+          "title": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
+          "url": "https://arxiv.org/html/2612.36163",
+          "domain": "arxiv.org",
+          "published": "2026-12-23",
+          "point": "# HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own ## I Introduction Finally, to inform deployment wit…",
+          "why": ""
+        },
+        {
+          "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+          "url": "https://arxiv.org/html/2612.35449",
+          "domain": "arxiv.org",
+          "published": "2026-12-22",
+          "point": "# DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation ## 1 Introduction We therefore advocate…",
+          "why": ""
+        },
+        {
+          "title": "LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control",
+          "url": "https://arxiv.org/html/2612.39159v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-24",
+          "point": "# LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control ###### Abstract B…",
+          "why": ""
+        },
+        {
+          "title": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+          "url": "https://arxiv.org/html/2612.01678",
+          "domain": "arxiv.org",
+          "published": "2026-12-24",
+          "point": "# LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation 3 3footnotetext: Co-correspondi…",
+          "why": ""
+        },
+        {
+          "title": "Selection, Not Compression: Adaptive Context Managementfor Embodied Agents in Long-Horizon Manipulation",
+          "url": "https://arxiv.org/html/2612.39037",
+          "domain": "arxiv.org",
+          "published": "2026-12-24",
+          "point": "# Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation ###### Abstra…",
+          "why": ""
+        }
+      ]
+    },
+    {
+      "name": "AI for Science",
+      "query": "AI for science protein structure materials discovery simulation",
+      "ok": true,
+      "error": null,
+      "summary": "共检索到 8 条。",
+      "items": [
+        {
+          "title": "AI as an epistemic enhancer and its role in scientific understanding",
+          "url": "https://arxiv.org/html/2612.15328v1",
+          "domain": "arxiv.org",
+          "published": "2026-12-09",
+          "point": "# AI as an epistemic enhancer and its role in scientific understanding ## I AI for Science pre-deep learning Other examp…",
+          "why": ""
+        },
+        {
+          "title": "An AlphaFold moment for chemistry? | Science | AAAS",
+          "url": "https://www.science.org/content/article/alphafold-moment-chemistry",
+          "domain": "science.org",
+          "published": "2026-12-17",
+          "point": "Now a company is betting that the path leading to AlphaFold can work for chemistry too. Deep Principle, a startup that b…",
+          "why": ""
+        },
+        {
+          "title": "Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning",
+          "url": "https://arxiv.org/html/2612.11813v2",
+          "domain": "arxiv.org",
+          "published": "2026-12-09",
+          "point": "# Plausible Biomolecular Structure Prediction via Physics-informed Reinforcement Learning Crucially, we demonstrate that…",
+          "why": ""
+        },
+        {
+          "title": "The evolution of GPCR drug discovery from orthosteric screens to AI-guided designs | npj Drug Discovery",
+          "url": "https://www.nature.com/articles/s44386-026-00101-1",
+          "domain": "nature.com",
+          "published": "",
+          "point": "# Direct ligand discovery methods ## Structure-based drug design and virtual library screening for GPCR ligand discovery…",
+          "why": ""
+        },
+        {
+          "title": "Science Magazine",
+          "url": "https://www.science.org/cms/asset/9f07d619-33b2-4d22-aa1f-85eee0c2b9ec/productads.pdf",
+          "domain": "science.org",
+          "published": "2026-12-16",
+          "point": "#### innovations, and accelerate the application of research to patient care. ##### Sponsored Feature #### An AlphaFold…",
+          "why": ""
+        },
+        {
+          "title": "AI-designed molecules look impressive. How often do they work? | Nature",
+          "url": "https://www.nature.com/articles/d41586-026-03887-2.pdf",
+          "domain": "nature.com",
+          "published": "2026-12-01",
+          "point": "Generative artificial intelligence has begun to fundamentally transform the designing of synthetic proteins and chemical…",
+          "why": ""
+        }
+      ]
+    }
+  ],
+  "trends": [],
+  "watch": []
+}
